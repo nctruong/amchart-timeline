@@ -1,0 +1,17 @@
+{
+  "name": "@willnguyen/amchart-timeline",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "@amcharts/amcharts4": "^4.10.0",
+    "moment": "^2.29.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
